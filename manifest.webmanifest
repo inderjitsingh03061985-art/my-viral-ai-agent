@@ -1,0 +1,9 @@
+{
+  "name": "MY VIRAL AI AGENT",
+  "short_name": "Viral AI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "Hindi social media content studio"
+}
