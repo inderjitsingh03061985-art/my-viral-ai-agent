@@ -166,7 +166,7 @@ function randomIdea(){let c=document.getElementById('category').value;let x=pick
 async function askAI(prompt){
   const key=getKey();
   if(!key) throw new Error('NO_KEY');
-  const url=`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${key}`;
+  const url=`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${key}`;
   const res=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({contents:[{parts:[{text:prompt}]}]})});
   if(!res.ok){const e=await res.text();throw new Error('API_ERROR: '+e.slice(0,200))}
   const data=await res.json();
